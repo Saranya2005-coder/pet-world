@@ -1,0 +1,25 @@
+{
+  "name": "petworld",
+  "version": "1.0.0",
+  "description": "Pet World - Full Stack Pet Shop Website",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "nodemon backend/server.js",
+    "client": "cd frontend && npx serve .",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd backend && npm install",
+    "seed": "node backend/seed.js"
+  },
+  "keywords": [
+    "pet-shop",
+    "ecommerce",
+    "mern",
+    "full-stack"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^10.0.3",
+    "nodemon": "^3.1.14"
+  }
+}

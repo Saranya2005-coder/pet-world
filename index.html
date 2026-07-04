@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet World - Your Trusted Pet Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="/" class="navbar-brand">
+        <span class="brand-icon">🐾</span>
+        Pet World
+      </a>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="/" class="active">Home</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/pets.html">Pets</a>
+        <a href="pages/products.html">Products</a>
+        <a href="pages/services.html">Services</a>
+        <a href="pages/adoption.html">Adoption</a>
+        <a href="pages/contact.html">Contact</a>
+        <a href="pages/cart.html">Cart (<span id="cartCount">0</span>)</a>
+        <a href="pages/login.html" id="navLogin">Login</a>
+        <a href="pages/profile.html" id="navProfile" style="display:none">Profile</a>
+        <a href="#" id="navLogout" style="display:none" onclick="logoutUser()">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Welcome to <span>Pet World</span> 🐶</h1>
+        <p>Your one-stop destination for pet adoption, premium pet products, grooming services, and veterinary care. We treat your pets like family!</p>
+        <div class="hero-buttons">
+          <a href="pages/pets.html" class="btn btn-primary">Browse Pets 🐾</a>
+          <a href="pages/products.html" class="btn btn-outline">Shop Now 🛒</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-placeholder">🐕</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-icon">🐾</span>
+          <h3>Healthy Pets</h3>
+          <p>All our pets are vaccinated and health-checked by certified veterinarians.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🚚</span>
+          <h3>Free Delivery</h3>
+          <p>Free shipping on orders above Rs. 500. Fast delivery across the country.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">💝</span>
+          <h3>Pet Adoption</h3>
+          <p>Give a loving home to rescued pets. Every adoption saves a life!</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🏥</span>
+          <h3>Vet Support</h3>
+          <p>24/7 veterinary consultation and expert pet care advice available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Pets Section -->
+  <section class="section" style="background:#fff;">
+    <div class="container">
+      <h2 class="section-title">Featured Pets</h2>
+      <p class="section-subtitle">Find your new best friend from our adorable pets</p>
+      <div class="pets-grid" id="featuredPets">
+        <!-- Dynamically loaded -->
+      </div>
+      <div style="text-align:center;margin-top:30px;">
+        <a href="pages/pets.html" class="btn btn-primary">View All Pets →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Shop by Category</h2>
+      <p class="section-subtitle">Premium products for your furry friends</p>
+      <div class="products-grid" id="featuredProducts">
+        <!-- Dynamically loaded -->
+      </div>
+      <div style="text-align:center;margin-top:30px;">
+        <a href="pages/products.html" class="btn btn-primary">View All Products →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section" style="background:#fff;">
+    <div class="container">
+      <h2 class="section-title">What Pet Parents Say</h2>
+      <p class="section-subtitle">Hear from our happy customers</p>
+      <div class="testimonials-grid" id="homeTestimonials">
+        <!-- Dynamically loaded -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter / CTA Section -->
+  <section class="section" style="background:linear-gradient(135deg, var(--primary), #FF8E53);padding:60px 0;">
+    <div class="container" style="text-align:center;color:#fff;">
+      <h2 style="font-size:2rem;margin-bottom:15px;">Ready to Welcome a Pet?</h2>
+      <p style="font-size:1.1rem;margin-bottom:30px;opacity:0.9;">Visit our store or browse online to find your perfect companion!</p>
+      <div>
+        <a href="pages/adoption.html" class="btn" style="background:#fff;color:var(--primary);font-weight:700;padding:14px 35px;">Adopt Now ❤️</a>
+        <a href="pages/contact.html" class="btn" style="background:transparent;color:#fff;border:2px solid #fff;padding:14px 35px;margin-left:15px;">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>🐾 Pet World</h3>
+          <p>Your trusted pet shop since 2020. We provide healthy pets, quality products, and expert services for all your pet needs.</p>
+          <div class="footer-social">
+            <a href="#" title="Facebook">📘</a>
+            <a href="#" title="Instagram">📸</a>
+            <a href="#" title="Twitter">🐦</a>
+            <a href="#" title="YouTube">📺</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="pages/about.html">About Us</a>
+          <a href="pages/pets.html">Browse Pets</a>
+          <a href="pages/products.html">Shop Products</a>
+          <a href="pages/services.html">Our Services</a>
+          <a href="pages/adoption.html">Pet Adoption</a>
+        </div>
+        <div class="footer-col">
+          <h3>Support</h3>
+          <a href="pages/faq.html">FAQ</a>
+          <a href="pages/contact.html">Contact Us</a>
+          <a href="pages/testimonials.html">Testimonials</a>
+          <a href="pages/about.html">About Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <p>📍 123 Pet Street, New Delhi, India</p>
+          <p>📞 +91 98765 43210</p>
+          <p>✉️ info@petworld.com</p>
+          <p>🕐 Mon-Sat: 9AM - 9PM</p>
+          <p>🕐 Sun: 10AM - 6PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pet World. All Rights Reserved. Made with ❤️ for Pets.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Load featured content on home page
+    document.addEventListener('DOMContentLoaded', function() {
+      loadFeaturedPets();
+      loadFeaturedProducts();
+      loadTestimonials();
+      updateCartCount();
+      checkAuth();
+    });
+  </script>
+</body>
+</html>
